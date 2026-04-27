@@ -1,0 +1,7 @@
+# Protograph Topology (4x26) - Directly Optimized Matrix
+# Column Degrees (Designable Part): [ 4 3 3 4 3 3 4 3 3 4 3 3 3 3 3 3 4 4 3 4 3 3 ]
+# Total Edges in A: 73, Max Column Weight in A: 4
+1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 0 1 1 1 0 0
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0
+1 0 0 1 1 0 1 0 0 1 0 0 0 0 0 1 1 1 0 1 1 0 0 0 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 1

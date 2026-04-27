@@ -1,0 +1,265 @@
+========================================================
+======    Exhaustive Test for encoder.h (BG1)   ======
+========================================================
+Test started on: Sat Aug 30 22:05:18 2025
+
+--- Running Test: BG=1, Zc=2, iLS=0, Kb=22 ---
+Alist initialized successfully. K=44, N=136
+Generated 37 random info bits, padded to K=44.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=4, iLS=0, Kb=22 ---
+Alist initialized successfully. K=88, N=272
+Generated 54 random info bits, padded to K=88.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=8, iLS=0, Kb=22 ---
+Alist initialized successfully. K=176, N=544
+Generated 94 random info bits, padded to K=176.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=16, iLS=0, Kb=22 ---
+Alist initialized successfully. K=352, N=1088
+Generated 325 random info bits, padded to K=352.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=32, iLS=0, Kb=22 ---
+Alist initialized successfully. K=704, N=2176
+Generated 565 random info bits, padded to K=704.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=64, iLS=0, Kb=22 ---
+Alist initialized successfully. K=1408, N=4352
+Generated 1297 random info bits, padded to K=1408.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=128, iLS=0, Kb=22 ---
+Alist initialized successfully. K=2816, N=8704
+Generated 1609 random info bits, padded to K=2816.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=256, iLS=0, Kb=22 ---
+Alist initialized successfully. K=5632, N=17408
+Generated 5005 random info bits, padded to K=5632.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=3, iLS=1, Kb=22 ---
+Alist initialized successfully. K=66, N=204
+Generated 61 random info bits, padded to K=66.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=6, iLS=1, Kb=22 ---
+Alist initialized successfully. K=132, N=408
+Generated 96 random info bits, padded to K=132.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=12, iLS=1, Kb=22 ---
+Alist initialized successfully. K=264, N=816
+Generated 172 random info bits, padded to K=264.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=24, iLS=1, Kb=22 ---
+Alist initialized successfully. K=528, N=1632
+Generated 473 random info bits, padded to K=528.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=48, iLS=1, Kb=22 ---
+Alist initialized successfully. K=1056, N=3264
+Generated 699 random info bits, padded to K=1056.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=96, iLS=1, Kb=22 ---
+Alist initialized successfully. K=2112, N=6528
+Generated 1625 random info bits, padded to K=2112.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=192, iLS=1, Kb=22 ---
+Alist initialized successfully. K=4224, N=13056
+Generated 2862 random info bits, padded to K=4224.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=384, iLS=1, Kb=22 ---
+Alist initialized successfully. K=8448, N=26112
+Generated 5546 random info bits, padded to K=8448.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=5, iLS=2, Kb=22 ---
+Alist initialized successfully. K=110, N=340
+Generated 72 random info bits, padded to K=110.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=10, iLS=2, Kb=22 ---
+Alist initialized successfully. K=220, N=680
+Generated 171 random info bits, padded to K=220.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=20, iLS=2, Kb=22 ---
+Alist initialized successfully. K=440, N=1360
+Generated 400 random info bits, padded to K=440.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=40, iLS=2, Kb=22 ---
+Alist initialized successfully. K=880, N=2720
+Generated 590 random info bits, padded to K=880.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=80, iLS=2, Kb=22 ---
+Alist initialized successfully. K=1760, N=5440
+Generated 1229 random info bits, padded to K=1760.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=160, iLS=2, Kb=22 ---
+Alist initialized successfully. K=3520, N=10880
+Generated 3271 random info bits, padded to K=3520.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=320, iLS=2, Kb=22 ---
+Alist initialized successfully. K=7040, N=21760
+Generated 5237 random info bits, padded to K=7040.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=7, iLS=3, Kb=22 ---
+Alist initialized successfully. K=154, N=476
+Generated 94 random info bits, padded to K=154.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=14, iLS=3, Kb=22 ---
+Alist initialized successfully. K=308, N=952
+Generated 239 random info bits, padded to K=308.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=28, iLS=3, Kb=22 ---
+Alist initialized successfully. K=616, N=1904
+Generated 510 random info bits, padded to K=616.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=56, iLS=3, Kb=22 ---
+Alist initialized successfully. K=1232, N=3808
+Generated 687 random info bits, padded to K=1232.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=112, iLS=3, Kb=22 ---
+Alist initialized successfully. K=2464, N=7616
+Generated 1397 random info bits, padded to K=2464.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=224, iLS=3, Kb=22 ---
+Alist initialized successfully. K=4928, N=15232
+Generated 4061 random info bits, padded to K=4928.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=9, iLS=4, Kb=22 ---
+Alist initialized successfully. K=198, N=612
+Generated 171 random info bits, padded to K=198.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=18, iLS=4, Kb=22 ---
+Alist initialized successfully. K=396, N=1224
+Generated 286 random info bits, padded to K=396.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=36, iLS=4, Kb=22 ---
+Alist initialized successfully. K=792, N=2448
+Generated 715 random info bits, padded to K=792.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=72, iLS=4, Kb=22 ---
+Alist initialized successfully. K=1584, N=4896
+Generated 1380 random info bits, padded to K=1584.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=144, iLS=4, Kb=22 ---
+Alist initialized successfully. K=3168, N=9792
+Generated 2630 random info bits, padded to K=3168.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=288, iLS=4, Kb=22 ---
+Alist initialized successfully. K=6336, N=19584
+Generated 3737 random info bits, padded to K=6336.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=11, iLS=5, Kb=22 ---
+Alist initialized successfully. K=242, N=748
+Generated 216 random info bits, padded to K=242.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=22, iLS=5, Kb=22 ---
+Alist initialized successfully. K=484, N=1496
+Generated 280 random info bits, padded to K=484.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=44, iLS=5, Kb=22 ---
+Alist initialized successfully. K=968, N=2992
+Generated 523 random info bits, padded to K=968.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=88, iLS=5, Kb=22 ---
+Alist initialized successfully. K=1936, N=5984
+Generated 1820 random info bits, padded to K=1936.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=176, iLS=5, Kb=22 ---
+Alist initialized successfully. K=3872, N=11968
+Generated 3248 random info bits, padded to K=3872.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=352, iLS=5, Kb=22 ---
+Alist initialized successfully. K=7744, N=23936
+Generated 6112 random info bits, padded to K=7744.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=13, iLS=6, Kb=22 ---
+Alist initialized successfully. K=286, N=884
+Generated 176 random info bits, padded to K=286.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=26, iLS=6, Kb=22 ---
+Alist initialized successfully. K=572, N=1768
+Generated 350 random info bits, padded to K=572.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=52, iLS=6, Kb=22 ---
+Alist initialized successfully. K=1144, N=3536
+Generated 642 random info bits, padded to K=1144.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=104, iLS=6, Kb=22 ---
+Alist initialized successfully. K=2288, N=7072
+Generated 1431 random info bits, padded to K=2288.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=208, iLS=6, Kb=22 ---
+Alist initialized successfully. K=4576, N=14144
+Generated 4043 random info bits, padded to K=4576.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=15, iLS=7, Kb=22 ---
+Alist initialized successfully. K=330, N=1020
+Generated 219 random info bits, padded to K=330.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=30, iLS=7, Kb=22 ---
+Alist initialized successfully. K=660, N=2040
+Generated 605 random info bits, padded to K=660.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=60, iLS=7, Kb=22 ---
+Alist initialized successfully. K=1320, N=4080
+Generated 662 random info bits, padded to K=1320.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=120, iLS=7, Kb=22 ---
+Alist initialized successfully. K=2640, N=8160
+Generated 2265 random info bits, padded to K=2640.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+--- Running Test: BG=1, Zc=240, iLS=7, Kb=22 ---
+Alist initialized successfully. K=5280, N=16320
+Generated 4958 random info bits, padded to K=5280.
+[PASS] Codeword verified successfully (syndrome is all-zero).
+
+========================================================
+======              Test Summary                  ======
+========================================================
+>>> Passed 51 out of 51 tests.
+>>> All exhaustive tests for encoder.h (BG1) passed successfully!

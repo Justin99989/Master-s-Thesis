@@ -1,0 +1,11 @@
+# Puncturing Analysis for the optimized 4x26 core graph (Direct DE)
+# Punctured_Cols, Code_Rate, Threshold_Eb/N0(dB)
+
+# Rate = 22/25 (Puncturing 1 column)
+0, 0.8800, 3.490560
+0, 0.8800, 3.490560
+0, 0.8800, 3.490560
+0, 0.8800, 3.490560
+
+# Rate = 11/12 (Puncturing 2 columns, col 25 is fixed)
+0 25, 0.9167, 4.098726

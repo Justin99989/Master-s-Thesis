@@ -1,0 +1,22 @@
+===== Step Summary =====
+Step         : 0
+Type         : CORE
+Matrix size  : 4 x 48
+Code rate    : 44/48 = 0.9166666667
+Threshold    : 15.7807617188 dB
+Fitness      : 31.8936157227
+Parent row   : 0
+New row idx  : 0
+New col idx  : 0
+Support wt   : 0
+Active pos   :
+Description  : 
+
+--- Core row weights (front-44 cols) ---
+  core row 0 : weight=37  [split candidate]
+  core row 1 : weight=35  [split candidate]
+  core row 2 : weight=30  [split candidate]
+  core row 3 : weight=35  [split candidate]
+
+--- Split history up to this step (0 events) ---
+  (none)

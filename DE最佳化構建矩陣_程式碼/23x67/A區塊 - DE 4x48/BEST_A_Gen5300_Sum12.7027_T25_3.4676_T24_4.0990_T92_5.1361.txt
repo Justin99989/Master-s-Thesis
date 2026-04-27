@@ -1,0 +1,8 @@
+# Protograph Topology (4x26) - Direct Optimization (0/1/2)
+# Column Weights (A-Block): [ 5 4 3 3 3 4 3 3 4 4 3 3 3 3 3 4 3 4 3 3 3 3 ]
+# Total Weight (A): 74, Max Col Weight (A): 5
+# NOTE: '2' indicates a double-edge connection (weight 2).
+1 1 0 0 0 1 0 0 1 1 0 0 0 1 0 1 1 1 0 0 1 0 1 1 0 0
+2 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 0 1 1 1 0 1 1 1 1 0
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 1 1
+1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 1

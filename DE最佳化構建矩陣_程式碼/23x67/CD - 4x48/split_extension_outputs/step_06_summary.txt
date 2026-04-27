@@ -1,0 +1,12 @@
+Step: 6
+Type: EXTENSION
+Matrix size: 10 x 54
+Rate: 44/54 = 0.8148148148
+Threshold(main): 13.8050155640
+Fitness: 13.8050155640
+Parent row: -1
+New row: 9
+New col: 53
+Support weight: 5
+Active positions: 42 44 45 46 47
+Description: Add extension row 9 with 5 active positions over information/core prefix and nested parity anchor column 53.

@@ -1,0 +1,1 @@
+#Gen,Pop,Evals,BestFitness,AvgFitness,mu_F,mu_CR

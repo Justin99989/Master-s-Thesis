@@ -1,0 +1,9 @@
+# Comprehensive Puncturing Analysis
+# Mode: Direct Optimization with Double-Edge Support on Col 0
+# Thresholds are Eb/N0 (dB)
+
+--- Rate = 22/25 (Single Puncture) ---
+Puncture {0}: 3.473043 dB
+
+--- Rate = 22/24 (Double Puncture) ---
+Puncture {0, 25}: 4.087556 dB

@@ -1,0 +1,14 @@
+[MAIN] Log file opened (if available).
+[MAIN] RNG initialized.
+[MAIN] Selected iLS index = 1
+[Z_SET] iLS=1, num_Z=8
+[MAIN] Loading BG from FINAL_BG_46x68_BINARY.txt ...
+[BG] Loaded BG from FINAL_BG_46x68_BINARY.txt (46 x 68).
+[MAIN] Preparing S_row and S_col based on paper's algebraic method...
+[MAIN]  > S_col exponents generated.
+[MAIN]  > S_row exponents generated.
+[MAIN] T_cc table generated and expanded: 741 x 68. elapsed=0.003 sec
+[MAIN] WANC weights prepared (num_w_c=3, num_Z=8). elapsed=0.000000 sec
+[MAIN] Starting GRASP multi-start (10 runs)...
+
+[MAIN] === GRASP run 1 / 10 ===

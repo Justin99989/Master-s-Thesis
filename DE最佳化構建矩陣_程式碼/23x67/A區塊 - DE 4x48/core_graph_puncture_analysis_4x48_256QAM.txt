@@ -1,0 +1,8 @@
+# Analysis for the optimized 4x44 A-Block (Total 4x48) under 256QAM
+# Thresholds are Eb/N0 (dB)
+
+--- Rate = 44/48 (Mother Rate) ---
+Full Transmission: 15.738953 dB
+
+--- Rate = 0.9258 (Rate Matching) ---
+Scale Col 47 (0.5264): 16.057407 dB

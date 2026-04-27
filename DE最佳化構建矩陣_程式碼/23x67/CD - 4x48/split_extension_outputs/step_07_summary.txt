@@ -1,0 +1,12 @@
+Step: 7
+Type: SPLIT
+Matrix size: 11 x 55
+Rate: 44/55 = 0.8000000000
+Threshold(main): 13.5701370239
+Fitness: 13.5701370239
+Parent row: 2
+New row: 10
+New col: 54
+Support weight: 13
+Active positions: 11 15 28 29 31 34 36 37 38 39 40 41 43
+Description: Split core row 2 into updated row 2 and new split row 10 using 13 borrowed prefix edges; new anchor column = 54.

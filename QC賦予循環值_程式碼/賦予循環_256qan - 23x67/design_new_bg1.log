@@ -1,0 +1,100 @@
+[MAIN] Loading Mother BG from FINAL_BG_23x67_BINARY.txt ...
+[MAIN] Reconstructing all 20 submatrices via GF(2) XOR...
+[MAIN] Running multi-rate DFS for all 20 submatrices...
+
+[MAIN] Starting Joint Optimization (GRASP 20 runs)...
+
+[MAIN] === GRASP run 1 / 20 ===
+[MAIN] Run 1 finished. Joint WANC(L6) = 51522576.562500
+[MAIN]   ★★★ New best found: 51522576.562500 (old=179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000.000000) ★★★
+
+[MAIN] === GRASP run 2 / 20 ===
+[MAIN] Run 2 finished. Joint WANC(L6) = 52336075.000000
+
+[MAIN] === GRASP run 3 / 20 ===
+[MAIN] Run 3 finished. Joint WANC(L6) = 51789999.479167
+
+[MAIN] === GRASP run 4 / 20 ===
+[MAIN] Run 4 finished. Joint WANC(L6) = 51416826.562500
+[MAIN]   ★★★ New best found: 51416826.562500 (old=51522576.562500) ★★★
+
+[MAIN] === GRASP run 5 / 20 ===
+[MAIN] Run 5 finished. Joint WANC(L6) = 52030615.104167
+
+[MAIN] === GRASP run 6 / 20 ===
+[MAIN] Run 6 finished. Joint WANC(L6) = 51868625.000000
+
+[MAIN] === GRASP run 7 / 20 ===
+[MAIN] Run 7 finished. Joint WANC(L6) = 52051282.291667
+
+[MAIN] === GRASP run 8 / 20 ===
+[MAIN] Run 8 finished. Joint WANC(L6) = 52228743.750000
+
+[MAIN] === GRASP run 9 / 20 ===
+[MAIN] Run 9 finished. Joint WANC(L6) = 52169176.041667
+
+[MAIN] === GRASP run 10 / 20 ===
+[MAIN] Run 10 finished. Joint WANC(L6) = 51771811.979167
+
+[MAIN] === GRASP run 11 / 20 ===
+[MAIN] Run 11 finished. Joint WANC(L6) = 51432619.791667
+
+[MAIN] === GRASP run 12 / 20 ===
+[MAIN] Run 12 finished. Joint WANC(L6) = 51755304.166667
+
+[MAIN] === GRASP run 13 / 20 ===
+[MAIN] Run 13 finished. Joint WANC(L6) = 51775099.479167
+
+[MAIN] === GRASP run 14 / 20 ===
+[MAIN] Run 14 finished. Joint WANC(L6) = 52272783.854167
+
+[MAIN] === GRASP run 15 / 20 ===
+[MAIN] Run 15 finished. Joint WANC(L6) = 51981826.041667
+
+[MAIN] === GRASP run 16 / 20 ===
+[MAIN] Run 16 finished. Joint WANC(L6) = 51864245.312500
+
+[MAIN] === GRASP run 17 / 20 ===
+[MAIN] Run 17 finished. Joint WANC(L6) = 51872155.208333
+
+[MAIN] === GRASP run 18 / 20 ===
+[MAIN] Run 18 finished. Joint WANC(L6) = 51820154.687500
+
+[MAIN] === GRASP run 19 / 20 ===
+[MAIN] Run 19 finished. Joint WANC(L6) = 51992483.854167
+
+[MAIN] === GRASP run 20 / 20 ===
+[MAIN] Run 20 finished. Joint WANC(L6) = 51723420.312500
+
+[MAIN] Best Joint WANC(L6) after GRASP: 51416826.562500
+
+[MAIN] Starting 3-Stage Fine-Tuning Strategy...
+
+[MAIN] >>> Phase 1: Global Tuning (Warm-up) <<<
+
+[MAIN] >>> Phase 2: Kernel Tuning (The Hammer) <<<
+  >> Kernel Iteration 1/5 <<
+  >> Kernel Iteration 2/5 <<
+  >> Kernel Iteration 3/5 <<
+  >> Kernel Iteration 4/5 <<
+  >> Kernel Iteration 5/5 <<
+  >> Kernel Iteration 6/5 <<
+  >> Kernel Iteration 7/5 <<
+  >> Kernel Iteration 8/5 <<
+  >> Kernel Iteration 9/5 <<
+  >> Kernel Iteration 10/5 <<
+  >> Kernel Iteration 11/5 <<
+  >> Kernel Iteration 12/5 <<
+  >> Kernel Iteration 13/5 <<
+  >> Kernel Iteration 14/5 <<
+  >> Kernel Iteration 15/5 <<
+
+[MAIN] >>> Phase 3: Extension Tuning (Repair, 5 Iterations) <<<
+  >> Extension Iteration 1/5 <<
+  >> Extension Iteration 2/5 <<
+  >> Extension Iteration 3/5 <<
+  >> Extension Iteration 4/5 <<
+  >> Extension Iteration 5/5 <<
+
+[MAIN] Optimization Completed.
+[MAIN] All done. Total elapsed time = 56352.102 sec

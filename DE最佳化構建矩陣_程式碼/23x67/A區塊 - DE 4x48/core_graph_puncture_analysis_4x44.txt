@@ -1,0 +1,11 @@
+# Analysis for the optimized 4x44 A-Block (Total 4x48)
+# Thresholds are Eb/N0 (dB)
+
+--- Rate = 44/48 (Mother Rate) ---
+Full Transmission: 3.969087 dB
+
+--- Rate = 0.9258 (Rate Matching) ---
+Scale Col 47 (0.5264): 4.177250 dB
+
+--- Rate = 44/47 (Puncture Col 47) ---
+Puncture {47}: 4.421484 dB

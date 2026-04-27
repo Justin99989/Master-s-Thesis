@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "name": "windows-gcc-x64",
+      "includePath": [
+        "${workspaceFolder}/**"
+      ],
+      "defines": [
+        "_DEBUG",
+        "UNICODE",
+        "__GNUC__=5",
+        "__cdecl=__attribute__((__cdecl__))"
+      ],
+      "intelliSenseMode": "windows-gcc-x64",
+      "browse": {
+        "path": [
+          "${workspaceRoot}",
+          "C:\\MinGW\\include",
+          "C:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include",
+          "C:\\MinGW\\lib\\gcc\\mingw32\\6.3.0\\include\\c++"
+        ],
+        "limitSymbolsToIncludedHeaders": true,
+        "databaseFilename": ""
+      },
+      "cStandard": "${default}",
+      "cppStandard": "${default}",
+      "compilerPath": "C:/x86_64-13.2.0-release-posix-seh-ucrt-rt_v11-rev1/mingw64/bin/gcc.exe"
+    }
+  ],
+  "version": 4
+}
